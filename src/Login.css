@@ -1,0 +1,52 @@
+/* Corrige o tamanho dos elementos */
+* {
+  box-sizing: border-box;
+}
+
+/* Fundo */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+  font-family: Arial, sans-serif;
+}
+
+/* Caixa */
+.Login {
+  max-width: 320px;
+  width: 90%;
+  margin: 120px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+/* Botão */
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #ffffff;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* Hover azul */
+button:hover {
+  background-color: #2196f3;
+  color: white;
+}
